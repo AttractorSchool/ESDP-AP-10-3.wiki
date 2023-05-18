@@ -1,4 +1,4 @@
-# Основные правила
+## Основные правила
 
 **1. Ветка master остается нетронутой до окончания проекта, то есть пока мы точно не будем уверены в готовности проекта на 100%**
 
@@ -31,17 +31,22 @@ _Когда фича сделана и ее проверили на качест
 
 **5. Pull request и Merge pull request**
 
-**Слияние запроса на вытягивание в вышестоящей ветви после завершения работы имеют право делать только Капитан и Аналитик(merge pull request)**
+Pull request - Создание запроса на включение изменений
 
 Описание и пошаговая инструкция с картинками как создать Pull request на github
 
 https://docs.github.com/ru/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request
 
+Merge pull request - выполнение слияния двух веток(внесение изменений из одной ветки в другую)
+
 Описание и пошаговая инструкция с картинками как выполнить merge pull request на github
 
 https://docs.github.com/ru/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/merging-a-pull-request
 
-# Дополнительная информация
+
+**6. Слияние запроса на вытягивание в вышестоящей ветви после завершения работы имеют право делать только Капитан и Аналитик(merge pull request)**
+
+## Дополнительная информация
 
 Если у вас возникли проблемы с git или вы хотите подтянуть ваши знания
 
