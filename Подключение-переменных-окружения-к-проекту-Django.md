@@ -1,0 +1,1 @@
+Источник: https://djangocentral.com/environment-variables-in-django/
